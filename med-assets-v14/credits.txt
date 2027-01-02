@@ -1,2 +1,2 @@
-meSpeak.js 2.0.2, Norbert Landsteiner, GPL, https://github.com/mikolalysenko/mespeak
 ECDICT, MIT https://github.com/skywind3000/ECDICT
+Natural voices: KittenTTS, see ../voice16/NOTICE.txt
